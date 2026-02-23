@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.env
+.venv
+env/
+venv/
+
+# Logs & temp files
+*.log
+frames.log
+temp_run/
+
+# Output / generated files
+output/
+
+# Secrets / keys
+key.py
+
+# OS
+.DS_Store
+Thumbs.db
